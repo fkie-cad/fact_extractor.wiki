@@ -8,13 +8,18 @@ The idea is to have a custom utility for each container, archive or firmware upd
 
 The extractor then detects the file type automatically and chooses the correct unpack plugin.
 
-FACT can be extended easily via plug-ins.
+The plugin concept is designed to make the extractor extendable. Depending on related work plugin code can be very short and simple. This can be seen for examples where a [python library]() or [binary tool]() exists, that already handles the extraction.
+The more complex part in these cases is to add a file type signature, where it does not exists in the standard linux file magic library.
 
 ## Setup
 
+See the [readme](https://github.com/fkie-cad/fact_extractor) for setup instructions.
+
 ## Usage
 
-## Development
+See the [readme](https://github.com/fkie-cad/fact_extractor) for usage instructions.
+
+## Plugin Development
 
 :exclamation: Before you start developing your own plug-ins, have a look at the [FACT coding guidlines](https://github.com/fkie-cad/FACT_core/wiki/coding-guidelines).
 
@@ -28,3 +33,35 @@ Adding submodules is a on liner:
 ```sh
 git submodule add https://github.com/YOUR_REPO_PATH.git fact_extractor/plugins/unpacker/NAME_OF_YOUR_PLUG-IN
 ```
+
+## File magic
+
+For cases where a new file type signature is needed, the [fact type library]() has to be extended.
+This is typically the case if an unpacker for a firmware update format is developed. Common container and compression formats on the other hand are generally covered by the existing file library.
+Given that the *fact type library* is installed (via pip git+https) you can check if your file is detected with
+
+```sh
+$ some command
+```
+
+Development of file signatures has to be done according to the [file man page](). Signatures are stored in the `fact_helper_file/mime` directory of the [library]().
+
+A typical workflow then includes the steps:
+1. Detect a file format that can't be extracted with fact_extractor yet
+1. Reverse format to find actionable magic for signature
+1. Develop signature according to [1]()
+1. Push to [library]() (via fork)
+   1. Increment library version
+1. `pip install -U git+https://github.com/<your_fork>/fact_helper_file.git`
+   1. (Optional) Create pull request to `fkie-cad/fact_helper_file`
+
+## Community quotes regarding fact_extractor
+
+No one yet:
+> fact_extractor is so neat, I use it everyday
+
+Some person:
+> Finally a usable extractor that does not pollute my system
+
+Maybe a relative (?):
+> FACT was already cool, and now I can also use the extraction standalone? Whoa!
