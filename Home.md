@@ -8,7 +8,7 @@ The idea is to have a custom utility for each container, archive or firmware upd
 
 The extractor then detects the file type automatically and chooses the correct unpack plugin.
 
-The plugin concept is designed to make the extractor extendable. Depending on related work plugin code can be very short and simple. This can be seen for examples where a [python library]() or [binary tool]() exists, that already handles the extraction.
+The plugin concept is designed to make the extractor extendable. Depending on related work plugin code can be very short and simple. This can be seen for examples where a [python library](https://github.com/fkie-cad/fact_extractor/blob/master/fact_extractor/plugins/unpacking/intel_hex/code/intel_hex.py) or [binary tool](https://github.com/fkie-cad/fact_extractor/blob/master/fact_extractor/plugins/unpacking/stuffit/code/sit.py) exists, that already handles the extraction.
 The more complex part in these cases is to add a file type signature, where it does not exists in the standard linux file magic library.
 
 ## Setup
