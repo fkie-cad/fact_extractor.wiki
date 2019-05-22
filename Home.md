@@ -36,21 +36,21 @@ git submodule add https://github.com/YOUR_REPO_PATH.git fact_extractor/plugins/u
 
 ## File magic
 
-For cases where a new file type signature is needed, the [fact type library]() has to be extended.
+For cases where a new file type signature is needed, the [fact type library](https://github.com/fkie-cad/fact_helper_file) has to be extended.
 This is typically the case if an unpacker for a firmware update format is developed. Common container and compression formats on the other hand are generally covered by the existing file library.
 Given that the *fact type library* is installed (via pip git+https) you can check if your file is detected with
 
 ```sh
-$ some command
+$ python3 -c "from fact_helper_file import get_file_type_from_path;print(get_file_type_from_path('<path_to_your_file>'))"
 ```
 
-Development of file signatures has to be done according to the [file man page](). Signatures are stored in the `fact_helper_file/mime` directory of the [library]().
+Development of file signatures has to be done according to the [magic man page](https://linux.die.net/man/5/magic). Signatures are stored in the `fact_helper_file/mime` directory of the [library](https://github.com/fkie-cad/fact_helper_file).
 
 A typical workflow then includes the steps:
 1. Detect a file format that can't be extracted with fact_extractor yet
 1. Reverse format to find actionable magic for signature
-1. Develop signature according to [1]()
-1. Push to [library]() (via fork)
+1. Develop signature according to [1](https://linux.die.net/man/5/magic)
+1. Push to [library](https://github.com/fkie-cad/fact_helper_file) (via fork)
    1. Increment library version
 1. `pip install -U git+https://github.com/<your_fork>/fact_helper_file.git`
    1. (Optional) Create pull request to `fkie-cad/fact_helper_file`
