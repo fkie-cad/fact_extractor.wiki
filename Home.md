@@ -26,7 +26,7 @@ See the [readme](https://github.com/fkie-cad/fact_extractor) for usage instructi
 :question: If you have any questions or problems regarding plug-in development, do not hesitate to ask [here](https://github.com/fkie-cad/fact_extractor/issues/new) or [here](https://gitter.im/FACT_core/community).
 
 All important information regarding coding of new plugins is collected in the [plugin development wiki](plugin-development).
-If like to contribute a plugin you can simply fork fact_extractor and develop your plugin there.
+If you like to contribute a plugin, you can simply fork fact_extractor and develop your plugin there.
 Alternatively you can also develop in private and later add the plugin as git submodule on other installations. Or develop using your own favourite license on GitHub.
 Adding submodules is a one liner:
 
@@ -36,7 +36,7 @@ git submodule add https://github.com/YOUR_REPO_PATH.git fact_extractor/plugins/u
 
 ## File magic
 
-For cases where a new file type signature is needed, the [fact type library](https://github.com/fkie-cad/fact_helper_file) has to be extended.
+If your case needs a new file type signature, the [fact type library](https://github.com/fkie-cad/fact_helper_file) has to be extended.
 This is typically the case if an unpacker for a firmware update format is developed. Common container and compression formats on the other hand are generally covered by the existing file library.
 Given that the *fact type library* is installed (via pip git+https) you can check if your file is detected with
 
