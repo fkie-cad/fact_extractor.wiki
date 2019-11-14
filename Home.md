@@ -48,8 +48,8 @@ Development of file signatures has to be done according to the [magic man page](
 
 A typical workflow then includes the steps:
 1. Detect a file format that can't be extracted with fact_extractor yet
-1. Reverse format to find actionable magic for signature
-1. Develop signature according to [1](https://linux.die.net/man/5/magic)
+1. Reverse the format to find actionable magic for signature
+1. Develop a signature according to [these guidelines](https://linux.die.net/man/5/magic)
 1. Push to [library](https://github.com/fkie-cad/fact_helper_file) (via fork)
    1. Increment library version
 1. `pip install -U git+https://github.com/<your_fork>/fact_helper_file.git`
