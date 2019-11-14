@@ -27,8 +27,8 @@ See the [readme](https://github.com/fkie-cad/fact_extractor) for usage instructi
 
 All important information regarding coding of new plugins is collected in the [plugin development wiki](plugin-development).
 If like to contribute a plugin you can simply fork fact_extractor and develop your plugin there.
-Alternatively you can also develop in private and add the plugin as gitsubmodule. Or develop using your own favourite license.
-Adding submodules is a on liner:
+Alternatively you can also develop in private and later add the plugin as git submodule on other installations. Or develop using your own favourite license on GitHub.
+Adding submodules is a one liner:
 
 ```sh
 git submodule add https://github.com/YOUR_REPO_PATH.git fact_extractor/plugins/unpacker/NAME_OF_YOUR_PLUG-IN
