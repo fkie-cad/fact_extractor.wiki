@@ -55,6 +55,8 @@ A typical workflow then includes the steps:
 1. `pip install -U git+https://github.com/<your_fork>/fact_helper_file.git`
    1. (Optional) Create pull request to `fkie-cad/fact_helper_file`
 
+:bulb: Some further help is provided in the libraries [wiki](https://github.com/fkie-cad/fact_helper_file/wiki)
+
 ## Community quotes regarding fact_extractor
 
 No one yet:
