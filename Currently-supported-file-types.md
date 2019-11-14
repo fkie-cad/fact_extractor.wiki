@@ -1,0 +1,98 @@
+The following list shows all currently supported mime types. Note that;
+
+1) a large number of these are defined/specified by the FACT team and do not necessarily confirm to an official naming of the containers authors.
+2) further types might be supported through our fallback carver (binwalk) or through some of our plugins while we are not aware of it.
+
+See remarks below the list for some more information.
+
+- application/gzip
+- application/java-archive
+- application/rar
+- application/vnd.debian.binary-package
+- application/vnd.ms-cab-compressed
+- application/x-7z-compressed
+- application/x-ace
+- application/x-adf
+- application/x-alzip
+- application/x-arc
+- application/x-archive
+- application/x-arj
+- application/x-bzip2
+- application/x-cab
+- application/x-chm
+- application/x-compress
+- application/x-cpio
+- application/x-debian-package
+- application/x-dms
+- application/x-dosexec
+- application/x-executable
+- application/x-gzip
+- application/x-iso9660-image
+- application/x-lha
+- application/x-lrzip
+- application/x-lzh
+- application/x-lzip
+- application/x-lzma
+- application/x-lzop
+- application/x-rar
+- application/x-redhat-package-manager
+- application/x-rpm
+- application/x-rzip
+- application/x-shar
+- application/x-sit
+- application/x-sitx
+- application/x-stuffit
+- application/x-stuffitx
+- application/x-tar
+- application/x-xz
+- application/x-zip-compressed
+- application/x-zoo
+- application/zip
+- application/zpaq
+- audio/flac
+- compression/zlib
+- filesystem/ambarella-romfs
+- filesystem/avm-sqfs-fake
+- filesystem/btrfs
+- filesystem/cramfs
+- filesystem/dosmbr
+- filesystem/ext2
+- filesystem/ext3
+- filesystem/ext4
+- filesystem/fat
+- filesystem/hfs
+- filesystem/jffs2
+- filesystem/jffs2-big
+- filesystem/jfs
+- filesystem/minix
+- filesystem/ntfs
+- filesystem/reiserfs
+- filesystem/romfs
+- filesystem/squashfs
+- filesystem/ubifs
+- filesystem/udf
+- filesystem/xfs
+- filesystem/yaffs
+- firmware/adobe85
+- firmware/ambarella
+- firmware/dahua
+- firmware/dji-drone
+- firmware/dsk1.0
+- firmware/dsk1.0-extended
+- firmware/hp-pjl
+- firmware/hp-us
+- firmware/intel-hex
+- firmware/ros
+- firmware/srecord
+- firmware/tek
+- firmware/tp-link
+- firmware/tp-wr702n
+- firmware/trx
+- firmware/ubi-image
+- firmware/u-boot
+- firmware/uefi
+- firmware/xerox-dlm
+- firmware/xtek
+- text/postscript
+
+Some of the types might seem curious. E.g. postscript while being used for text mainly is seen as container for update formats of printer firmware.
