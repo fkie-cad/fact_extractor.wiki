@@ -57,9 +57,9 @@ You should use the following self explanatory template to write your plug-in.
 This plugin unpacks CONTAINER_NAME files.
 '''
  
-name = 'PLUGIN_NAME'
-mime_patterns = ['MIME_PATTERN_1', 'MIME_PATTERN_2', ...]
-version = 'x.x'
+NAME = 'PLUGIN_NAME'
+MIME_PATTERNS = ['MIME_PATTERN_1', 'MIME_PATTERN_2', ...]
+VERSION = 'x.x'
 
 
 def unpack_function(file_path, tmp_dir):
@@ -76,7 +76,7 @@ def unpack_function(file_path, tmp_dir):
 # ----> Do not edit below this line <----
 def setup(unpack_tool):
     for item in mime_patterns:
-        unpack_tool.register_plugin(item, (unpack_function, name, version))
+        unpack_tool.register_plugin(item, (unpack_function, NAME, VERSION))
 ``` 
 :thumbsup: **Hint:** An unpacking plug-in can provide several unpackers. This means you can add several PLUGIN_NAME.py files in the *./code/* directory.  
 :thumbsup: **Hint:** If you need to call an external program, you can use *common_helper_process.execute_shell_command(COMMAND)*.
