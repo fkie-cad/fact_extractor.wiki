@@ -75,7 +75,7 @@ def unpack_function(file_path, tmp_dir):
 
 # ----> Do not edit below this line <----
 def setup(unpack_tool):
-    for item in mime_patterns:
+    for item in MIME_PATTERNS:
         unpack_tool.register_plugin(item, (unpack_function, NAME, VERSION))
 ``` 
 :thumbsup: **Hint:** An unpacking plug-in can provide several unpackers. This means you can add several PLUGIN_NAME.py files in the *./code/* directory.  
