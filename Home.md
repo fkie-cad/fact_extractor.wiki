@@ -34,6 +34,12 @@ Adding submodules is a one liner:
 git submodule add https://github.com/YOUR_REPO_PATH.git fact_extractor/plugins/unpacker/NAME_OF_YOUR_PLUG-IN
 ```
 
+You can use your custom extraction plug-in within FACT by building your own docker image:
+
+```sh
+docker build -t fkiecad/fact_extractor:latest .
+```
+
 ## File magic
 
 If your case needs a new file type signature, the [fact type library](https://github.com/fkie-cad/fact_helper_file) has to be extended.
